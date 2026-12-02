@@ -23,7 +23,7 @@ dependencies {
     implementation 'org.springframework.boot:spring-boot-starter-validation'
     implementation 'tools.jackson.dataformat:jackson-dataformat-yaml'
     implementation 'org.apache.commons:commons-lang3'
-    implementation 'io.pebbletemplates:pebble-spring-boot-starter:4.1.3'
+    implementation 'io.pebbletemplates:pebble-spring-boot-starter:4.2.0'
 
     // Security + magic link auth (brought to all consumers; beans activate via storyline.security.enabled)
     implementation 'org.springframework.boot:spring-boot-starter-security'

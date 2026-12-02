@@ -37,13 +37,13 @@ dependencies {
 
     // JobRunr Pro & Jackson serialization
     implementation project(':storyline-viewer')
-    implementation 'org.jobrunr:jobrunr-pro-spring-boot-4-starter:9.0.5'
+    implementation 'org.jobrunr:jobrunr-pro-spring-boot-4-starter:9.1.0'
 
     implementation 'com.zaxxer:HikariCP'
     implementation 'org.postgresql:postgresql'
 
     // Fake data generation
-    implementation 'net.datafaker:datafaker:2.7.0'
+    implementation 'net.datafaker:datafaker:3.0.0'
 
     developmentOnly 'org.springframework.boot:spring-boot-devtools'
 }
